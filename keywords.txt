@@ -1,0 +1,39 @@
+#######################################
+# Syntax Coloring Map For JaumeControlManual
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+JaumeControlManual	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+configurarPines	KEYWORD2
+configurarServo	KEYWORD2
+configurarVelocidades	KEYWORD2
+motorDelante	KEYWORD2
+motorAtras	KEYWORD2
+arribaIzquierda	KEYWORD2
+arriba	KEYWORD2
+arribaDerecha	KEYWORD2
+izquierda	KEYWORD2
+centro	KEYWORD2
+derecha	KEYWORD2
+atrasIzquierda	KEYWORD2
+atras	KEYWORD2
+atrasDerecha	KEYWORD2
+girarIzquierda	KEYWORD2
+parar	KEYWORD2
+girarDerecha	KEYWORD2
+bajarVelocidadGiro	KEYWORD2
+subirVelocidadGiro	KEYWORD2
+bajarVelocidad	KEYWORD2
+subirVelocidad	KEYWORD2
+servoCentro	KEYWORD2
+servoIzquierda	KEYWORD2
+servoDerecha	KEYWORD2
+registrarRutasHTTP	KEYWORD2
